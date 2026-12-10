@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220"><title>Sign in · MicroRCA</title>
+<link rel="stylesheet" href="/static/login.css">
+</head>
+<body>
+<main class="login-layout">
+  <section class="login-story">
+    <a class="login-brand" href="/"><span class="login-mark">M</span><span>Micro<span>RCA</span></span></a>
+    <div class="story-content">
+      <div class="eyebrow"><span></span> INCIDENT INTELLIGENCE PLATFORM</div>
+      <h1>See the failure.<br><em>Trace the cause.</em><br>Restore confidence.</h1>
+      <p>One workspace to connect service dependencies, investigate incidents and review recovery recommendations.</p>
+      <div class="story-points"><div><b>01</b><span>Dependency-aware root cause analysis</span></div><div><b>02</b><span>Evidence from metrics, logs and code</span></div><div><b>03</b><span>Human-approved recovery workflow</span></div></div>
+    </div>
+    <div class="story-foot">MICRORCA · OPERATIONS WORKSPACE</div>
+  </section>
+  <section class="login-panel">
+    <a class="back-home" href="/">← Back to homepage</a>
+    <div class="login-card">
+      <div class="lock-icon">⌑</div>
+      <p class="eyebrow dark">SECURE ACCESS</p>
+      <h2>Welcome back</h2>
+      <p class="subtext">Sign in to continue to your MicroRCA workspace.</p>
+      <div id="notice" class="form-error" role="status"></div>
+      <form id="form" novalidate>
+        <label for="email">Email address</label>
+        <div class="password-wrap"><input id="email" type="email" autocomplete="username" required placeholder="you@example.com"></div>
+        <label class="field-gap" for="pw">Password</label>
+        <div class="password-wrap"><input id="pw" type="password" autocomplete="current-password" required placeholder="Enter your password"><button type="button" id="toggle" aria-pressed="false">Show</button></div>
+        <div class="form-error" id="err" role="alert"></div>
+        <button class="submit" type="submit" id="go">Sign in <span>→</span></button>
+      </form>
+      <form id="register-form" novalidate hidden>
+        <label for="display-name">Your name</label>
+        <div class="password-wrap"><input id="display-name" type="text" autocomplete="name" maxlength="80" placeholder="Full name"></div>
+        <label class="field-gap" for="register-email">Email address</label>
+        <div class="password-wrap"><input id="register-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+        <label class="field-gap" for="register-pw">Create password</label>
+        <div class="password-wrap"><input id="register-pw" type="password" autocomplete="new-password" placeholder="At least 10 characters"><button type="button" id="register-toggle">Show</button></div>
+        <div class="form-error" id="register-err" role="alert"></div>
+        <button class="submit" type="submit" id="register-go">Create owner account <span>→</span></button>
+      </form>
+      <p id="show-register-line" class="subtext switch-line">First time here? <a href="#register" id="show-register">Create the owner account</a></p>
+      <p id="show-login-line" class="subtext switch-line" hidden>Already have an account? <a href="#login" id="show-login">Sign in</a></p>
+      <div class="login-note"><span>ⓘ</span><p>Registration creates the first workspace owner account. After it is created, public registration closes. Your account is stored locally in SQLite; passwords are salted and hashed.</p></div>
+    </div>
+    <p class="panel-foot">Protected session · Sign out when you finish</p>
+  </section>
+</main>
+<script src="/static/login.js" defer></script>
+</body></html>

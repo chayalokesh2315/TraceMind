@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MicroRCA detects microservice failures, traces dependency impact and builds evidence-based recovery plans.">
+<meta name="theme-color" content="#0b1220">
+<title>MicroRCA — Intelligent incident investigation</title>
+<link rel="stylesheet" href="/static/welcome.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="MicroRCA home"><span class="mark">M</span><span>Micro<span class="accent">RCA</span></span></a>
+  <nav aria-label="Main navigation"><a href="#workflow">How it works</a><a href="#capabilities">Capabilities</a><a href="#safety">Safety</a></nav>
+  <div class="header-actions"><a class="sign-in" href="/login">Sign in</a><a class="button small" id="launchTop" href="/app">Open dashboard <span aria-hidden="true">↗</span></a></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span> DEPENDENCY-AWARE · LLM-POWERED INCIDENT RESPONSE</div>
+      <h1>Find what failed.<br><span class="gradient">Understand why.</span><br>Know what to do next.</h1>
+      <p class="lead">MicroRCA connects service dependencies with metrics, logs, traces and repository evidence to identify likely root causes and build incident-specific recovery plans.</p>
+      <div class="hero-actions"><a class="button" id="launchHero" href="/app">Open MicroRCA <span aria-hidden="true">→</span></a><a class="secondary-button" href="#workflow">Explore the workflow</a></div>
+      <div class="trust-line"><span>● Dependency graph analysis</span><span>● Evidence-grounded AI</span><span>● Human-approved recovery</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Illustration of service dependencies and incident diagnosis">
+      <div class="visual-top"><span><i></i> INCIDENT INVESTIGATION</span><span class="live-tag">● LIVE VIEW</span></div>
+      <div class="graph">
+        <div class="node node-front"><b>Frontend</b><small>Elevated latency</small></div>
+        <div class="edge e1"></div><div class="edge e2"></div><div class="edge e3"></div>
+        <div class="node node-checkout"><b>Checkout</b><small>Request timeouts</small></div>
+        <div class="node node-payment"><span class="root-dot"></span><b>Payment</b><small>Root cause candidate</small><em>HIGH CPU</em></div>
+        <div class="node node-db"><b>Payment DB</b><small>Dependency healthy</small></div>
+      </div>
+      <div class="visual-footer"><span class="status-pill">● ROOT CAUSE CANDIDATE</span><span>Evidence → Explanation → Recovery</span></div>
+    </div>
+  </section>
+  <section class="metrics-strip" aria-label="System workflow">
+    <div><b>01</b><span>Collect telemetry</span></div><div><b>02</b><span>Build dependency graph</span></div><div><b>03</b><span>Rank root causes</span></div><div><b>04</b><span>Generate recovery plan</span></div>
+  </section>
+  <section class="section" id="workflow">
+    <div class="section-heading"><div class="eyebrow">THE INVESTIGATION WORKFLOW</div><h2>From scattered signals<br>to a clear recovery path.</h2><p>One investigation flow that connects the failure, its blast radius and the next engineering action.</p></div>
+    <div class="workflow-grid">
+      <article><span class="step">01 / OBSERVE</span><div class="icon">⌁</div><h3>Collect the evidence</h3><p>Bring together metrics, logs, distributed traces, API signals and incident timelines.</p></article>
+      <article><span class="step">02 / CONNECT</span><div class="icon">⌘</div><h3>Follow dependencies</h3><p>Construct a service graph, distinguish the likely origin from downstream symptoms and map the impact.</p></article>
+      <article><span class="step">03 / INVESTIGATE</span><div class="icon">✳</div><h3>Ask the LLM with context</h3><p>Provide ranked suspects, telemetry and relevant repository evidence so explanations are incident-specific.</p></article>
+      <article><span class="step">04 / RECOVER</span><div class="icon">↗</div><h3>Plan and verify recovery</h3><p>Review immediate mitigations, permanent fixes and verification steps before applying changes.</p></article>
+    </div>
+  </section>
+  <section class="capabilities" id="capabilities">
+    <div class="section-heading"><div class="eyebrow">BUILT FOR DEBUGGING DISTRIBUTED SYSTEMS</div><h2>More than an alert.<br>A guided investigation.</h2></div>
+    <div class="cap-grid">
+      <div><h3>Dependency-aware RCA</h3><p>Rank suspicious services, trace caller impact and investigate multiple possible roots.</p></div>
+      <div><h3>Repository context</h3><p>Connect service names to source files, static findings and recent commits without executing repository code.</p></div>
+      <div><h3>LLM-generated recovery</h3><p>Generate hypotheses, evidence, mitigations, permanent fixes and prevention steps from the incident context.</p></div>
+      <div><h3>Operational visibility</h3><p>Monitor incidents, inspect signal timelines, review history and connect alerting integrations.</p></div>
+    </div>
+  </section>
+  <section class="safety" id="safety">
+    <div><div class="eyebrow">HUMAN-IN-THE-LOOP BY DESIGN</div><h2>Recommendations you can inspect.<br>Changes you control.</h2><p>AI output is treated as a hypothesis, not an instruction. Review supporting evidence, approve or reject proposed actions, apply changes through your normal workflow and compare before/after signals.</p></div>
+    <div class="safety-card"><div class="shield">✓</div><h3>No blind auto-remediation</h3><p>MicroRCA does not execute generated shell commands, deploy code or modify databases. Approval records review; recovery is verified separately.</p></div>
+  </section>
+  <section class="bottom-cta"><div><div class="eyebrow">READY TO INVESTIGATE?</div><h2>Start with the evidence.</h2><p>Open the dashboard to inspect incidents, connect a repository and configure your telemetry source.</p></div><a class="button" id="launchBottom" href="/app">Launch dashboard →</a></section>
+</main>
+<footer><a class="wordmark" href="/"><span class="mark">M</span><span>Micro<span class="accent">RCA</span></span></a><span>Intelligent root cause analysis for microservices.</span><a href="/login">Sign in</a></footer>
+<script src="/static/welcome.js" defer></script>
+</body>
+</html>

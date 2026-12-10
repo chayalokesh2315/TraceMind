@@ -1,0 +1,6 @@
+signals,cpu,network,error,memory
+metrics,1.0,0.0,1.0,1.0
+logs,0.5,0.0,1.0,1.0
+traces,1.0,0.67,0.67,1.0
+api,0.17,0.17,0.67,0.83
+metrics+logs+traces+api,1.0,0.5,0.83,1.0

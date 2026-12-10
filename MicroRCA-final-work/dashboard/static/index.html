@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>MicroRCA</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="app-body">
+<a class="skip" href="#main">Skip to content</a>
+<div id="offline" class="banner" role="alert" hidden>Can't reach the dashboard server. Retrying every few seconds.</div>
+<div class="app-shell">
+  <aside class="sidebar" aria-label="Application sidebar">
+    <a class="brand" href="#/" aria-label="MicroRCA overview">
+      <span class="brand-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30"><path d="M15 7 7 22M15 7l8 15" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="7" r="5" fill="#62d7ce"/><circle cx="7" cy="22" r="4" fill="#152238" stroke="currentColor" stroke-width="2"/><circle cx="23" cy="22" r="4" fill="#152238" stroke="currentColor" stroke-width="2"/></svg></span>
+      <span><strong>MicroRCA</strong><small>OPERATIONS</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#/" data-route="home"><span class="nav-icon" aria-hidden="true">⌂</span><span>Overview</span></a>
+      <a href="#/incidents" data-route="incidents"><span class="nav-icon" aria-hidden="true">◷</span><span>Incidents</span></a>
+      <a href="#/repo" data-route="repo"><span class="nav-icon" aria-hidden="true">⌁</span><span>Repository</span></a>
+      <a href="#/service-map" data-route="service-map"><span class="nav-icon" aria-hidden="true">◇</span><span>Service Map</span></a>
+      <a href="#/settings" data-route="settings"><span class="nav-icon" aria-hidden="true">⚙</span><span>Settings</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-status" title="Telemetry connection status"><span class="dot" id="live-dot"></span><span><b id="live-text">Checking telemetry</b><small>Telemetry status</small></span></div>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="workspace-topbar" aria-label="Workspace toolbar">
+      <span class="workspace-context">MicroRCA <span aria-hidden="true">/</span> Incident intelligence workspace</span>
+      <div class="topbar-right"><span class="secure-label"><span class="secure-dot"></span> Protected workspace</span><button class="toolbar-icon" id="theme" aria-label="Toggle appearance" title="Toggle appearance">◐</button><button class="toolbar-signout" id="signout" hidden>Sign out</button></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="/static/lib.js" defer></script>
+<script src="/static/charts.js" defer></script>
+<script src="/static/views.js" defer></script>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+numpy>=1.26
+scikit-learn>=1.4
+pandas>=2.0
+
+PyYAML>=6.0
+
+# Model Context Protocol SDK
+mcp>=1.9,<2.0

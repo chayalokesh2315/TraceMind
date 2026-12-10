@@ -1,0 +1,71 @@
+scenario,method,top1,top3,mrr
+all signals,metrics only,0.56,0.69,0.6598955627705627
+all signals,logs only,0.42,0.65,0.5690741341991342
+all signals,traces only,0.605,0.69,0.6798529942279942
+all signals,fusion (no graph),0.645,0.82,0.750803932178932
+all signals,PageRank (simple),0.545,0.815,0.6887265512265511
+all signals,dependency heuristic,0.75,0.875,0.8189229797979798
+all signals,graph walk (weak),0.37,0.595,0.5344152236652238
+all signals,learned LR + dropout,0.68,0.855,0.7788418109668109
+all signals,"learned GB, no dropout",0.91,0.945,0.9381507936507936
+all signals,learned GB + dropout (ours),0.915,0.96,0.9417916666666666
+missing metrics,metrics only,0.065,0.245,0.24501244588744592
+missing metrics,logs only,0.42,0.65,0.5690741341991342
+missing metrics,traces only,0.605,0.69,0.6798529942279942
+missing metrics,fusion (no graph),0.69,0.86,0.7860699855699855
+missing metrics,PageRank (simple),0.58,0.685,0.6794747474747476
+missing metrics,dependency heuristic,0.66,0.785,0.7464613997113997
+missing metrics,graph walk (weak),0.365,0.615,0.53041341991342
+missing metrics,learned LR + dropout,0.69,0.81,0.7691848845598845
+missing metrics,"learned GB, no dropout",0.72,0.87,0.8148354978354978
+missing metrics,learned GB + dropout (ours),0.835,0.925,0.8906666666666666
+missing logs,metrics only,0.56,0.69,0.6598955627705627
+missing logs,logs only,0.07,0.255,0.25316341991341995
+missing logs,traces only,0.605,0.69,0.6798529942279942
+missing logs,fusion (no graph),0.72,0.905,0.821294191919192
+missing logs,PageRank (simple),0.61,0.735,0.7060818903318904
+missing logs,dependency heuristic,0.715,0.825,0.7898836580086581
+missing logs,graph walk (weak),0.39,0.625,0.5581774891774891
+missing logs,learned LR + dropout,0.74,0.905,0.8284213564213565
+missing logs,"learned GB, no dropout",0.915,0.96,0.9413392857142858
+missing logs,learned GB + dropout (ours),0.915,0.95,0.9413333333333332
+missing traces,metrics only,0.56,0.69,0.6598955627705627
+missing traces,logs only,0.42,0.65,0.5690741341991342
+missing traces,traces only,0.125,0.295,0.3006809163059163
+missing traces,fusion (no graph),0.545,0.69,0.6509617604617606
+missing traces,PageRank (simple),0.515,0.815,0.6830165945165945
+missing traces,dependency heuristic,0.675,0.705,0.7265411255411256
+missing traces,graph walk (weak),0.325,0.655,0.5157027417027417
+missing traces,learned LR + dropout,0.675,0.7,0.7344945887445888
+missing traces,"learned GB, no dropout",0.63,0.755,0.7157133838383838
+missing traces,learned GB + dropout (ours),0.695,0.885,0.8008154761904761
+metrics only,metrics only,0.56,0.69,0.6598955627705627
+metrics only,logs only,0.07,0.255,0.25316341991341995
+metrics only,traces only,0.125,0.295,0.3006809163059163
+metrics only,fusion (no graph),0.56,0.69,0.6598955627705627
+metrics only,PageRank (simple),0.635,0.825,0.7485584415584415
+metrics only,dependency heuristic,0.7,0.705,0.7443457792207792
+metrics only,graph walk (weak),0.365,0.73,0.5633026695526695
+metrics only,learned LR + dropout,0.7,0.74,0.7584769119769119
+metrics only,"learned GB, no dropout",0.6,0.765,0.7049570707070707
+metrics only,learned GB + dropout (ours),0.695,0.915,0.8092638888888888
+"shifted system (24 svc, noisy)",metrics only,0.585,0.65,0.6421459254521074
+"shifted system (24 svc, noisy)",logs only,0.355,0.505,0.46960819476398624
+"shifted system (24 svc, noisy)",traces only,0.645,0.775,0.7229270002499407
+"shifted system (24 svc, noisy)",fusion (no graph),0.615,0.805,0.7232624062309416
+"shifted system (24 svc, noisy)",PageRank (simple),0.36,0.69,0.5546069269773166
+"shifted system (24 svc, noisy)",dependency heuristic,0.815,0.92,0.8704278703677681
+"shifted system (24 svc, noisy)",graph walk (weak),0.22,0.53,0.43750250851995703
+"shifted system (24 svc, noisy)",learned LR + dropout,0.69,0.87,0.7887750069268611
+"shifted system (24 svc, noisy)","learned GB, no dropout",0.895,0.935,0.9238875915750916
+"shifted system (24 svc, noisy)",learned GB + dropout (ours),0.925,0.97,0.9509188311688312
+shifted + missing traces,metrics only,0.585,0.65,0.6421459254521074
+shifted + missing traces,logs only,0.355,0.505,0.46960819476398624
+shifted + missing traces,traces only,0.04,0.14,0.1565316895763709
+shifted + missing traces,fusion (no graph),0.545,0.63,0.6143913276537031
+shifted + missing traces,PageRank (simple),0.29,0.68,0.5087800246419425
+shifted + missing traces,dependency heuristic,0.655,0.71,0.710889833097684
+shifted + missing traces,graph walk (weak),0.155,0.52,0.38973740549638214
+shifted + missing traces,learned LR + dropout,0.625,0.685,0.6817095608275529
+shifted + missing traces,"learned GB, no dropout",0.6,0.69,0.6701048218413106
+shifted + missing traces,learned GB + dropout (ours),0.695,0.855,0.787841611819553

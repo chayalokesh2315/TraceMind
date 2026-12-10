@@ -1,0 +1,11 @@
+{
+  "url": "http://localhost:9090",
+  "services": ["frontend", "cart", "checkout", "payment"],
+  "edges": [["frontend", "cart"], ["frontend", "checkout"], ["checkout", "payment"]],
+  "step": 15, "baseline_s": 600, "recent_s": 120, "settle_s": 60,
+  "queries": {
+    "cpu": "sum(rate(container_cpu_usage_seconds_total{pod=~\"{service}.*\"}[1m]))",
+    "latency": "histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket{service=\"{service}\"}[1m])) by (le))",
+    "error_rate": "sum(rate(http_requests_total{service=\"{service}\",status=~\"5..\"}[1m])) / sum(rate(http_requests_total{service=\"{service}\"}[1m]))"
+  }
+}

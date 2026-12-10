@@ -1,0 +1,5 @@
+ranker,set,n,accuracy,high_n,high_acc,medium_n,medium_acc,low_n,low_acc,auroc,brier_calibrated,brier_constant
+dependency heuristic,"simulated, hard mix",770,0.781,450,0.93,192,0.57,128,0.57,0.794,0.1416,0.1713
+dependency heuristic,"live, all sets pooled",124,0.992,84,1.0,23,0.96,17,1.0,0.78,0.0084,0.008
+GB (single+multi trained),"simulated, hard mix",770,0.931,584,0.99,133,0.86,53,0.47,0.944,0.0446,0.0641
+GB (single+multi trained),"live, all sets pooled",124,1.0,105,1.0,13,1.0,6,1.0,,,

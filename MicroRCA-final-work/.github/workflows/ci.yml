@@ -1,0 +1,16 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: Tests, simulated benchmark, evaluation on included live data, report
+        run: python run_all.py ci
+      - name: Live testbed smoke test (2 short incidents)
+        run: python -m testbed.run_incidents --n 2 --baseline 4 --fault 4 --out /tmp/ci_smoke
+      - uses: actions/upload-artifact@v4
+        with: {name: results, path: results/}

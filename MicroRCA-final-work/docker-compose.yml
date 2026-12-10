@@ -1,0 +1,12 @@
+# Untested in the authoring sandbox (no Docker there). All services run inside one container per job,
+# because the testbed starts its 9 service processes itself and talks to them on 127.0.0.1.
+services:
+  testbed:            # generate live fault-injection incidents into ./data/incidents
+    build: .
+    command: python -m testbed.run_incidents --n 24 --out data/incidents
+    volumes: ["./data:/app/data"]
+  dashboard:          # browse incidents at http://localhost:8000
+    build: .
+    command: python -m dashboard.server --host 0.0.0.0 --port 8000
+    ports: ["8000:8000"]
+    volumes: ["./data:/app/data"]

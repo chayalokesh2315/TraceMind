@@ -1,0 +1,1 @@
+{ "name": "microrca-ui-tests", "private": true, "devDependencies": { "jsdom": "^26.0.0" } }
